@@ -35,7 +35,8 @@ descrição breve sobre o sistema
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
 | RNF01 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Must | 1 | Desempenho | Funcionalidade |
-| RNF02 | O tempo de resposta de efetuar locação dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | Eficincia de Tempo | Funcionalidade |
+| RNF02 | O sistema deve ter uma interface gráfica para facilitar o uso. | Must| 2 | Eficiência de Tempo | Funcionalidade |
+| RNF03 | Deve ser implementado de forma a facilitar a manutenção. | Must | 3 | Manutenabilidade | Funcionalidade  | 
 
 ###4.3	Regras de Negócio
 | ID | Descrição | Prioridade | 
@@ -71,7 +72,9 @@ descrever tecnologias usadas no sistema, justificando cada uma delas com base no
 ####2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Desempenho | RNF01| Aumentar eficiência computacional | 
+| Desempenho | RNF01| Aumentar eficiência computacional |
+| Desempenho | RNF02| Deverá ser usado o Java, pois permite o uso de bibliotecas gráficas para a criação rápida de interfaces. |
+| Manutenabilidade | RNF03| Aplicar o padrão MVC. |  
 
 
 ####2.1.3   Arquitetura de Software
