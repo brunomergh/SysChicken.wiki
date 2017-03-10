@@ -1,4 +1,4 @@
-# TRABALHO INTEGRADO: Título do trabalho
+# TRABALHO INTEGRADO: SysChicken
 
 Trabalho desenvolvido durante a disciplina de:
 - Projeto de Sistemas
