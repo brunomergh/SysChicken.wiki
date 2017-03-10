@@ -38,6 +38,7 @@ descrição breve sobre o sistema
 | RNF02 | O sistema deve ter uma interface gráfica para facilitar o uso. | Must| 2 | Portabilidade | Funcionalidade |
 | RNF03 | Deve ser implementado de forma a facilitar a manutenção. | Must | 3 | Manutenabilidade | Funcionalidade  | 
 
+
 ###4.3	Regras de Negócio
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
