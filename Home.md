@@ -34,7 +34,7 @@ descrição breve sobre o sistema
 ###4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
-| RNF01 | A entrada de dados de efetuar locação pelo atendente deverá ser realizada em no máximo 30 segundos | Must | 2 | Facilidade de Operação | Funcionalidade |
+| RNF01 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Must | 1 | Desempenho | Funcionalidade |
 | RNF02 | O tempo de resposta de efetuar locação dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | Eficincia de Tempo | Funcionalidade |
 
 ###4.3	Regras de Negócio
@@ -71,7 +71,7 @@ descrever tecnologias usadas no sistema, justificando cada uma delas com base no
 ####2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Facilidade de Operação | RNF03, RNF08| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, a entrada por meio de seleção ou leitura de código de barras ao invés da digitação de campos. | 
+| Desempenho | RNF01| Aumentar eficiência computacional | 
 
 
 ####2.1.3   Arquitetura de Software
