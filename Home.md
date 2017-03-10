@@ -35,7 +35,7 @@ descrição breve sobre o sistema
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
 | RNF01 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Must | 1 | Desempenho | Funcionalidade |
-| RNF02 | O sistema deve ter uma interface gráfica para facilitar o uso. | Must| 2 | Eficiência de Tempo | Funcionalidade |
+| RNF02 | O sistema deve ter uma interface gráfica para facilitar o uso. | Must| 2 | Portabilidade | Funcionalidade |
 | RNF03 | Deve ser implementado de forma a facilitar a manutenção. | Must | 3 | Manutenabilidade | Funcionalidade  | 
 
 ###4.3	Regras de Negócio
