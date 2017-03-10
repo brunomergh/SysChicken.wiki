@@ -1,15 +1,12 @@
 # TRABALHO INTEGRADO: Título do trabalho
 
-Trabalho desenvolvido durante as disciplinas de:
-- Banco de Dados 2, 
-- Engenharia de Software, 
-- Programação Orientada a Objetos 2,
+Trabalho desenvolvido durante a disciplina de:
 - Projeto de Sistemas
 
 
 **INTEGRANTES DO GRUPO:** 
-- Nome integrante 1
-- Nome integrante 2<br>
+- Bruno Dell'Orto Mergh
+- Gabriela Pontes Breder<br>
 
         
 #Sumário
