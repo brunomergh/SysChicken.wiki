@@ -15,13 +15,41 @@ Trabalho desenvolvido durante a disciplina de:
 #Gerência de Requisitos
 
 ##1	Motivação e Propósito do Sistema 
-escrever os motivos, necessidades e benefícios do projeto.
+
+A motivação do desenvolvimento e implementação do SysChicken surgiu da necessidade real de duas sócias de uma lanchonete que vende franguinho em Vitória. Não há qualquer tipo de sistema tecnológico para auxiliar nos pedidos, controle de estoque e de caixa e, por conta disso, o mínimo controle financeiro que existe acontece por meio de papeis. Muitas vezes os ingredientes acabam no meio da noite e ambas as sócias tiram dinheiro o do próprio bolso para suprir a necessidade momentânea de procurar algum estabelecimento aberto que tenha o produto. A fim de gerenciar a lanchonete, o SysChicken é um sistema com o propósito de oferecer controle de mesas e tempo de espera, controle de pedidos, estoque e caixa, e com isso ajudar para que o estabelecimento se mantenha e cresça cada dia mais com o auxílio da Tecnologia da Informação.
 
 ##2	Personas
-descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
+
+Dona Marcia
+63 anos
+Sócia do Franguinho
+
+Uma das sócias do franguinho, responsável pela área da cozinha. É leiga em relação a tecnologia e resistente às novas mudanças apresentadas 
+com a implementação do sistema. Prefere ter o controle da lanchonete no papel, mesmo que seja trabalhoso e não apresente retorno direto.
+
+
+Mariana
+35 anos
+Sócia do Franguinho
+
+A sócia mais nova é responsável pelo atendimento ao cliente e recebimento de pedidos no caixa e, apesar de não ser tão leiga com tecnologia, é receosa quanto às mudanças apresentadas, pois
+já está acostumada com a maneira atual em que trabalha. Prefere que o sistema seja o mais simples possível para que não haja dificuldade na hora de utilizá-lo
 
 ##3	Minimundo 
-descrição breve sobre o sistema 
+
+A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Ela trabalha oferecendo
+porções, em sua maioria de frango. Quando um cliente chega ao estabelecimento, o pedido pode ser feito diretamente no caixa ou então na mesa.
+Em ambas as formas, ele é anotado em um papel para ser passado para a cozinha. Quando feito no caixa, o pagamento também é registrado 
+no mesmo momento. Com a implantação do sistema, o pedido, além de registrado no papel, também será inserido em um computador. 
+Entretanto, não é escopo da implantação a integração com a cozinha, pois a Fast Frango não tem condições de comprar dois computadores, além do hábito e resistência das sócias
+em trabalhar com os pedidos em papel. Sobre o pedido, o sistema deve registrar: item, quantidade, preço e hora.
+Quando o atendimento é na mesa, deve-se ter também o controle de atendimento e tempo de espera de cada uma. Para isso, é necessário inserir também no pedido o número da mesa. O sistema deve calcular o tempo que o cliente está esperando
+e gerar um status de cor vermelha para as mesas ocupadas e verde para as atendidas. 
+Para controle de estoque, é necessário que o sistema registre todos os produtos, quantidade, preço e data de vencimento. Quando um pedido é feito, automaticamente
+é retirado o item do estoque. O sistema deve alertar quais produtos estão vencendo e acabando.
+Para controle de caixa, o sistema deve registrar a forma de pagamento, o valor e calcular o troco, se houver. Além disso, as sócias desejam que sejam
+gerados relatório ao final do dia sobre o valor total recebido, o lucro gerado e a quantidade de pedidos. O sistema deve informar também qual o horário em que houve mais movimento
+e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizados por Desktop e também por um aplicativo mobile.
 
 ##4	Requisitos de Usuários
 ###4.1	Requisitos Funcionais (Histórias de Usuário)
