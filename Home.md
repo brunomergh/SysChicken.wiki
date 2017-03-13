@@ -57,15 +57,15 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
 | RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
-| RF02 | EU, COMO cliente, POSSO acessar o acerto da locadora PARA QUE consiga ver os filmes disponíveis antes de sair de casa. | Should | 3 |
+| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
 
 ###4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
-| RNF01 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Must | 1 | Desempenho | Funcionalidade |
-| RNF02 | O sistema deve ter uma interface gráfica para facilitar o uso. | Must| 2 | Portabilidade | Funcionalidade |
-| RNF03 | Deve ser implementado de forma a facilitar a manutenção. | Must | 3 | Manutenabilidade | Funcionalidade  | 
-
+| RNF01 | Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
+| RNF02 | O sistema não deve permitir entrada de dados inválidos. | Must | 2 | Proteção contra erros | Sistema| 
+| RNF03 | O sistema deve ter uma interface gráfica para facilitar o uso. | Should| 3 | Portabilidade | Funcionalidade |
+| RNF04 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Should| 4 | Desempenho | Funcionalidade |
 
 ###4.3	Regras de Negócio
 | ID | Descrição | Prioridade | 
@@ -96,15 +96,15 @@ inserir principais diagramas comportamentais da análise (principalmente, estado
 ##2.    Projeto de Sistemas:
 ###2.1  Projeto Arquitetural 
 ####2.1.1   Plataforma de Implementação e Tecnologias
-descrever tecnologias usadas no sistema, justificando cada uma delas com base no contexto
+O sistema será web, pois existem diversas ferramentas para auxiliar na montagem da interface, facilitando o foco dos desenvolvedores para o back-end. Como tecnologia iremos usar o Java 8 para o back-end, Hibernate para conexão com o Banco de Dados(Postgre) e HTML5, CSS e Javascript para criar a interface com o usuário.
 
 ####2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Desempenho | RNF01| Aumentar eficiência computacional |
-| Desempenho | RNF02| Deverá ser usado o Java, pois permite o uso de bibliotecas gráficas para a criação rápida de interfaces. |
-| Manutenabilidade | RNF03| Aplicar o padrão MVC. |  
-
+| Manutenabilidade | RNF01| Aplicar o padrão MVC. |  
+| Proteção contra erros| RNF02| Validação de campos. |  
+| Desempenho | RNF03| Deverá ser usado o Java, pois permite o uso de bibliotecas gráficas para a criação rápida de interfaces, poucos ícones e textos na mesma tela, ícones sugestivos. |
+| Desempenho | RNF04| Aumentar eficiência computacional |
 
 ####2.1.3   Arquitetura de Software
 apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
@@ -120,10 +120,6 @@ apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #####Projeto da Visão
 apresentar protótipos de telas e diagramas de classes UML (caso realizado)
 OBS: Essa visão não tem nada a ver com Views de Banco de Dados
-
-__OBS DE BD2__: neste ponto a codificação não e necessária, somente as ideias de telas devem ser criadas, o princípio aqui é pensar na criação da interface para identificar possíveis informações a serem armazenadas ou descartadas <br>
-
-Sugestão: https://balsamiq.com/products/mockups/<br>
 
 ![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
 #####Projeto da Interação Humana
