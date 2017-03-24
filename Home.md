@@ -9,16 +9,16 @@ Trabalho desenvolvido durante a disciplina de:
 - Gabriela Pontes Breder<br>
 
         
-#Sumário
+# Sumário
 
 
-#Gerência de Requisitos
+# Gerência de Requisitos
 
-##1	Motivação e Propósito do Sistema 
+## 1	Motivação e Propósito do Sistema 
 
 A motivação do desenvolvimento e implementação do SysChicken surgiu da necessidade real de duas sócias de uma lanchonete que vende franguinho em Vitória. Não há qualquer tipo de sistema tecnológico para auxiliar nos pedidos, controle de estoque e de caixa e, por conta disso, o mínimo controle financeiro que existe acontece por meio de papeis. Muitas vezes os ingredientes acabam no meio da noite e ambas as sócias tiram dinheiro o do próprio bolso para suprir a necessidade momentânea de procurar algum estabelecimento aberto que tenha o produto. A fim de gerenciar a lanchonete, o SysChicken é um sistema com o propósito de oferecer controle de mesas e tempo de espera, controle de pedidos, estoque e caixa, e com isso ajudar para que o estabelecimento se mantenha e cresça cada dia mais com o auxílio da Tecnologia da Informação.
 
-##2	Personas
+## 2	Personas
 
 Dona Marcia
 63 anos
@@ -35,7 +35,7 @@ Sócia do Franguinho
 A sócia mais nova é responsável pelo atendimento ao cliente e recebimento de pedidos no caixa e, apesar de não ser tão leiga com tecnologia, é receosa quanto às mudanças apresentadas, pois
 já está acostumada com a maneira atual em que trabalha. Prefere que o sistema seja o mais simples possível para que não haja dificuldade na hora de utilizá-lo
 
-##3	Minimundo 
+## 3	Minimundo 
 
 A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Ela trabalha oferecendo
 porções, em sua maioria de frango. Quando um cliente chega ao estabelecimento, o pedido pode ser feito diretamente no caixa ou então na mesa.
@@ -51,15 +51,15 @@ Para controle de caixa, o sistema deve registrar a forma de pagamento, o valor e
 gerados relatório ao final do dia sobre o valor total recebido, o lucro gerado e a quantidade de pedidos. O sistema deve informar também qual o horário em que houve mais movimento
 e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizados por Desktop e também por um aplicativo mobile.
 
-##4	Requisitos de Usuários
-###4.1	Requisitos Funcionais (Histórias de Usuário)
+## 4	Requisitos de Usuários
+### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
 | RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
 | RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
 
-###4.2	Requisitos Não Funcionais
+### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
 | RNF01 | Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
@@ -67,7 +67,7 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | RNF03 | O sistema deve ter uma interface gráfica para facilitar o uso. | Should| 3 | Portabilidade | Funcionalidade |
 | RNF04 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Should| 4 | Desempenho | Funcionalidade |
 
-###4.3	Regras de Negócio
+### 4.3	Regras de Negócio
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
 | RN01 | Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente. | Must |
