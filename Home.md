@@ -58,6 +58,9 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | --- | --- | --- | --- |
 | RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
 | RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
+| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
+| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
+| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
