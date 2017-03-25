@@ -71,7 +71,7 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | --- | --- | --- | --- | --- |
 | RNF01 | Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
 | RNF02 | O sistema não deve permitir entrada de dados inválidos. | Must | 2 | Proteção contra erros | Sistema| 
-| RNF03 | O sistema deve ter uma interface gráfica para facilitar o uso. | Should| 3 | Portabilidade | Funcionalidade |
+| RNF03 | O sistema deve ter uma interface gráfica sugestiva, com poucos botões e ícones indicativos. | Should| 3 | Portabilidade | Funcionalidade |
 | RNF04 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Should| 4 | Desempenho | Funcionalidade |
 | RNF05 | Autenticação de usuário. | Should| 5 | Segurança | Funcionalidade |
 | RNF06 | Os dados precisam ser armazenados para consulta. | Should| 6 | Interoperabilidade | Funcionalidade |
