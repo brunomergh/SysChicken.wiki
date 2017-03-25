@@ -51,14 +51,14 @@ O sistema também deve contar com as telas de login, telas de relatório e uma e
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
 | RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
-| RF02 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Must | 3 |
+| RF02 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga realizar uma venda. | Must | 3 |
 | RF03 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga cadastrar os produtos. | Must | 6 |
 | RF04 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga consultar os produtos. | Must | 5 |
 | RF05 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga editar os produtos. | Should | 2 |
 | RF06 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga apagar os produtos. | Could | 1 |
 | RF07 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga fechar a conta de uma mesa. | Must | 3 |
 | RF08 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga gerar relatório de vendas. | Want| 4 |
-| RF09 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga acessar uma mesa para ver os produtos consumidos. | Must | 4 |
+| RF09 | EU, COMO cliente, POSSO acessar o sistema PARA ver o estoque atual. | Must | 4 |
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
