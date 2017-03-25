@@ -57,10 +57,14 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
 | RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
-| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
-| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
-| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
-| RF02 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Should | 3 |
+| RF02 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga registrar os pedidos. | Must | 3 |
+| RF03 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga cadastrar os produtos. | Must | 6 |
+| RF04 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga consultar os produtos. | Must | 5 |
+| RF05 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga editar os produtos. | Should | 2 |
+| RF06 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga apagar os produtos. | Could | 1 |
+| RF07 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga fechar a conta de uma mesa. | Must | 3 |
+| RF08 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga gerar relatório de vendas. | Want| 4 |
+| RF09 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga acessar uma mesa para ver os produtos consumidos. | Must | 4 |
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
@@ -69,6 +73,10 @@ e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizado
 | RNF02 | O sistema não deve permitir entrada de dados inválidos. | Must | 2 | Proteção contra erros | Sistema| 
 | RNF03 | O sistema deve ter uma interface gráfica para facilitar o uso. | Should| 3 | Portabilidade | Funcionalidade |
 | RNF04 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Should| 4 | Desempenho | Funcionalidade |
+| RNF05 | Autenticação de usuário. | Should| 5 | Segurança | Funcionalidade |
+| RNF06 | Os dados precisam ser armazenados para consulta. | Should| 6 | Interoperabilidade | Funcionalidade |
+| RNF07 | A interface do sistema deverá se comporta adequadamente independente do front-end que será utilizado para acesso – Browser, Smartphone ou Tablet. | Should| 7 | Usabilidade | Funcionalidade |
+
 
 ### 4.3	Regras de Negócio
 | ID | Descrição | Prioridade | 
@@ -104,10 +112,13 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 #### 2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Manutenabilidade | RNF01| Aplicar o padrão MVC. |  
+| Manutenibilidade | RNF01| Aplicar o padrão MVC. |  
 | Proteção contra erros| RNF02| Validação de campos. |  
 | Desempenho | RNF03| Deverá ser usado o Java, pois permite o uso de bibliotecas gráficas para a criação rápida de interfaces, poucos ícones e textos na mesma tela, ícones sugestivos. |
 | Desempenho | RNF04| Aumentar eficiência computacional |
+| Segurança | RNF05| Deve-se ter uma página inicial para que seja possível o usuário efetuar o login. |
+| Interoperabilidade | RNF06 | Integração com sistema do Banco de dados para armazenar os dados. |
+| Usabilidade | RNF07 | Uso de Design responsivo nas interfaces gráficas. |
 
 #### 2.1.3   Arquitetura de Software
 apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
