@@ -37,19 +37,13 @@ já está acostumada com a maneira atual em que trabalha. Prefere que o sistema 
 
 ## 3	Minimundo 
 
-A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Ela trabalha oferecendo
-porções, em sua maioria de frango. Quando um cliente chega ao estabelecimento, o pedido pode ser feito diretamente no caixa ou então na mesa.
-Em ambas as formas, ele é anotado em um papel para ser passado para a cozinha. Quando feito no caixa, o pagamento também é registrado 
-no mesmo momento. Com a implantação do sistema, o pedido, além de registrado no papel, também será inserido em um computador. 
-Entretanto, não é escopo da implantação a integração com a cozinha, pois a Fast Frango não tem condições de comprar dois computadores, além do hábito e resistência das sócias
-em trabalhar com os pedidos em papel. Sobre o pedido, o sistema deve registrar: item, quantidade, preço e hora.
-Quando o atendimento é na mesa, deve-se ter também o controle de atendimento e tempo de espera de cada uma. Para isso, é necessário inserir também no pedido o número da mesa. O sistema deve calcular o tempo que o cliente está esperando
-e gerar um status de cor vermelha para as mesas ocupadas e verde para as atendidas. 
-Para controle de estoque, é necessário que o sistema registre todos os produtos, quantidade, preço e data de vencimento. Quando um pedido é feito, automaticamente
-é retirado o item do estoque. O sistema deve alertar quais produtos estão vencendo e acabando.
-Para controle de caixa, o sistema deve registrar a forma de pagamento, o valor e calcular o troco, se houver. Além disso, as sócias desejam que sejam
-gerados relatório ao final do dia sobre o valor total recebido, o lucro gerado e a quantidade de pedidos. O sistema deve informar também qual o horário em que houve mais movimento
-e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizados por Desktop e também por um aplicativo mobile.
+A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Quando um cliente chega ao estabelecimento e se senta em uma mesa, a atendente vai até ele e anota o pedido escolhido pelo cardápio em um papel, que é entregue à cozinha, para que ele seja preparado. O controle de pedidos será feito através do sistema. O usuário deve passar todos os pedidos para o computador, ou no final do dia, quando o movimento é mais intenso, ou logo depois dele ser anotado.
+
+A fim de que o controle de pedidos possa ser feito, o sistema deve permitir que o usuário cadastre os itens que terão no seu cardápio. Vale lembrar que a lanchonete trabalha com a venda de porções, e por isso, cada item é formado por um ou mais produtos (um principal e os acompanhamentos). Sobre o produto, deseja-se saber: o nome, a quantidade (peso), nome fictício (opcional), quantidade de acompanhamentos, preço e o tipo (porção, bebida ou sobremesa). Caso um produto seja o principal de algum item do cardápio e também acompanhamento em outro, o usuário deve cadastrar o acompanhamento selecionando o produto, a quantidade que formará a porção extra e o nome fictício (opcional).
+
+Todas essas funcionalidades deverão ser integradas com o controle de estoque. Quando o usuário realiza uma compra, ele deve passar para o sistema realizar o controle. Sobre a compra, é necessário saber: o produto relacionado, a quantidade e o preço. Além disso, o sistema também deve ser capaz de registrar as despesas da lanchonete. Deseja-se que o usuário insira o nome da despesa e os custos (fixos ou variáveis).
+
+O sistema também deve contar com as telas de login, telas de relatório e uma específica para o cadastro de funcionários (nome, CPF, telefone e salário). O usuário deseja sejam gerados relatórios ao final do dia sobre o valor total recebido, o lucro gerado e a quantidade de pedidos. O sistema deve informar também qual o horário em que houve mais movimento e qual o item do cardápio que mais sai. Os relatórios deverão ser visualizados por Desktop e também por um aplicativo mobile.
 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
