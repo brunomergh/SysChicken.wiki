@@ -115,7 +115,8 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 | Usabilidade | RNF07 | Uso de Design responsivo nas interfaces gráficas. |
 
 #### 2.1.3   Arquitetura de Software
-apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
+![Alt text](http://oi65.tinypic.com/ofxa3o.jpg "Diagrama de Classe com MVC")
+
 
 ### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
