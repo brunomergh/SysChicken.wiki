@@ -127,8 +127,8 @@ apresentar diagrama de classes do domínio
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
-apresentar protótipos de telas e diagramas de classes UML (caso realizado)
-OBS: Essa visão não tem nada a ver com Views de Banco de Dados
+
+Esta seção é responsável por apresentar as telas que o Sistema deve conter. O protótipo encontra-se no ![link](https://drive.google.com/open?id=0BzHjGzGmE46AME41VzdwNktYaXM)
 
 ![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
 ##### Projeto da Interação Humana
