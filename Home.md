@@ -128,7 +128,7 @@ apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
 
-Esta seção é responsável por apresentar as telas que o Sistema deve conter. [Clique aqui] para acessar o protótipo.
+Esta seção é responsável por apresentar as telas que o Sistema deve conter. [CLique aqui](https://drive.google.com/open?id=0BzHjGzGmE46AME41VzdwNktYaXM) para acessar o protótipo.
 
 
 ![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
