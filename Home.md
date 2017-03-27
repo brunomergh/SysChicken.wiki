@@ -131,7 +131,6 @@ apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 Esta seção é responsável por apresentar as telas que o Sistema deve conter. [Clique aqui](https://drive.google.com/open?id=0BzHjGzGmE46AME41VzdwNktYaXM) para acessar o protótipo.
 
 
-![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
 ##### Projeto da Interação Humana
 apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.
 #### 2.2.3.  Projeto da Persistência de Dados
