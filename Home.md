@@ -57,9 +57,8 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 | RF04 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga consultar os produtos. | Must | 5 |
 | RF05 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga editar os produtos. | Should | 2 |
 | RF06 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga apagar os produtos. | Could | 1 |
-| RF07 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga fechar a conta de uma mesa. | Must | 3 |
-| RF08 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga gerar relatório de vendas. | Want| 4 |
-| RF09 | EU, COMO cliente, POSSO acessar o sistema PARA ver o estoque atual. | Must | 4 |
+| RF07 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga gerar relatório de vendas. | Want| 4 |
+| RF08 | EU, COMO cliente, POSSO acessar o sistema PARA ver o estoque atual. | Must | 4 |
 
 
 ### 4.2	Requisitos Não Funcionais
