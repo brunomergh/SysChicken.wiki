@@ -93,7 +93,7 @@ inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
 ** ATENÇO: USAR Notação Entidade-Relacionamentos se estiver fazendo BD2 e o diagrama de classes se estiver fazendo Projeto de Sistemas**
 
-![](http://imgur.com/a/obam9)
+![](http://i.imgur.com/Lakuk5U.jpg)
 
 ### 1.4  Modelagem Comportamental
 inserir principais diagramas comportamentais da análise (principalmente, estados)
@@ -130,7 +130,7 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 
 #### 2.1.3   Arquitetura de Software
 
-![](http://imgur.com/a/4yxMX)
+![](http://i.imgur.com/okRAuHK.jpg)
 
 
 ### 2.2. Projeto Detalhado
