@@ -33,7 +33,7 @@ A motivação do desenvolvimento e implementação do SysChicken surgiu da neces
 ## 3	Minimundo 
 
 
-A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Quando um cliente chega ao estabelecimento e se senta em uma mesa, a atendente vai até ele e anota o pedido escolhido pelo cardápio em um papel, que é entregue à cozinha, para que ele seja preparado. O controle de pedidos será feito através do sistema. O usuário deve passar todos os pedidos para o computador, ou no final do dia, quando o movimento é mais intenso, ou logo depois dele ser anotado.
+A lanchonete Fast Frango tem a necessidade de um sistema que gerencie os pedidos feitos e ajude a controlar o estoque e o caixa. Quando um cliente chega ao estabelecimento e se senta em uma mesa, a atendente vai até ele e anota o pedido escolhido pelo cardápio em um papel, que é entregue à cozinha, para que ele seja preparado. O controle de pedidos será feito através do sistema. O usuário deve passar todos os pedidos para o computador, ou no final do dia, quando o movimento é menos intenso, ou logo depois dele ser anotado.
 
 A fim de que o controle de pedidos possa ser feito, o sistema deve permitir que o usuário cadastre os itens que terão no seu cardápio. Vale lembrar que a lanchonete trabalha com a venda de porções, e por isso, cada item é formado por um ou mais produtos, ou seja, pode ser porção de apenas um produto ou então um combo. Sobre o produto, deseja-se saber apenas o nome. Para o item do cardápio é necessário informar o(s) produto(s) relacionado(s), preço, o peso ou a quantidade e o nome fictício (ex: Porção de frango com batata-frita).
 
