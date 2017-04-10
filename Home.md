@@ -111,12 +111,12 @@ inserir principais diagramas comportamentais da análise (principalmente, estado
 
 ### 2.1  Projeto Arquitetural 
 
-#### 2.1.1   Plataforma de Implementação e Tecnologias
+### 2.1.1   Plataforma de Implementação e Tecnologias
 
 O sistema será web, pois existem diversas ferramentas para auxiliar na montagem da interface, facilitando o foco dos desenvolvedores para o back-end. Como tecnologia iremos usar o Java 8 para o back-end, Hibernate para conexão com o Banco de Dados(Postgre) e HTML5, CSS e Javascript para criar a interface com o usuário.
 
 
-#### 2.1.2   Atributos de Qualidade e Táticas
+### 2.1.2   Atributos de Qualidade e Táticas
 
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
@@ -128,7 +128,7 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 | Interoperabilidade | RNF06 | Integração com sistema do Banco de dados para armazenar os dados. |
 | Usabilidade | RNF07 | Uso de Design responsivo nas interfaces gráficas. |
 
-#### 2.1.3   Arquitetura de Software
+### 2.1.3   Arquitetura de Software
 
 ![](http://i.imgur.com/okRAuHK.jpg)
 
@@ -136,24 +136,24 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 ### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
 #### 2.2.1.   Projeto da Lógica de Negócio
-##### Projeto do Domínio
+#### Projeto do Domínio
 apresentar diagrama de classes do domínio
-##### Projeto da Aplicação
+#### Projeto da Aplicação
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
-#### 2.2.2.  Projeto da Interface com Usuário
-##### Projeto da Visão
+### 2.2.2.  Projeto da Interface com Usuário
+### Projeto da Visão
 
-Esta seção é responsável por apresentar as telas que o Sistema deve conter. [Clique aqui](https://drive.google.com/open?id=0BzHjGzGmE46AME41VzdwNktYaXM) para acessar o protótipo.
+Esta seção é responsável por apresentar as telas que o Sistema deve conter. [Clique aqui](https://drive.google.com/open?id=0BzHjGzGmE46AS2tfblhoLUNMWmM) para acessar o protótipo.
 
 
-##### Projeto da Interação Humana
+### Projeto da Interação Humana
 apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.
-#### 2.2.3.  Projeto da Persistência de Dados
+### 2.2.3.  Projeto da Persistência de Dados
 apresentar classes de acesso ao banco de dados. apresentar diagramas de sequência.
 
-#### 2.4.   Padrões
-##### Padrões Arquiteturais
-##### Padrões de Projeto
+### 2.4.   Padrões
+### Padrões Arquiteturais
+### Padrões de Projeto
 
 No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
