@@ -51,14 +51,13 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
-| RF01 | EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. | Must | 2 |
-| RF02 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga realizar uma venda. | Must | 3 |
-| RF03 | EU, COMO usuário, POSSO acessar o sistema PARA QUE consiga cadastrar os produtos. | Must | 6 |
-| RF04 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga consultar os produtos. | Must | 5 |
-| RF05 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga editar os produtos. | Should | 2 |
-| RF06 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga apagar os produtos. | Could | 1 |
-| RF07 | EU, COMO cliente, POSSO acessar o sistema PARA QUE consiga gerar relatório de vendas. | Want| 4 |
-| RF08 | EU, COMO cliente, POSSO acessar o sistema PARA ver o estoque atual. | Must | 4 |
+| RF01 | Eu, como usuário, posso acessar o sistema para que consiga realizar uma venda. | Must | 3 |
+| RF02 | Eu, como usuário, posso acessar o sistema para que consiga cadastrar os produtos. | Must | 6 |
+| RF03 | Eu, como cliente, posso acessar o sistema para que consiga consultar os produtos. | Must | 5 |
+| RF04 | Eu, como cliente, posso acessar o sistema para que consiga editar os produtos. | Should | 2 |
+| RF05 | Eu, como cliente, posso acessar o sistema para que consiga apagar os produtos. | Could | 1 |
+| RF06 | Eu, como cliente, posso acessar o sistema para que consiga gerar relatório de vendas. | Want| 4 |
+| RF07 | Eu, como cliente, posso acessar o sistema para ver o estoque atual. | Must | 4 |
 
 
 ### 4.2	Requisitos Não Funcionais
@@ -79,8 +78,8 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
-| RN01 | Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente. | Must |
-| RN02 | Clientes em atraso não podem efetuar nem locações nem reservas. | Should |
+|  |  | |
+|  |  | |
 
 
 # Desenvolvimento do Sistema
