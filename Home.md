@@ -90,7 +90,6 @@ inserir diagrama dos subsistemas UML
 inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
 
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
-** ATENÇO: USAR Notação Entidade-Relacionamentos se estiver fazendo BD2 e o diagrama de classes se estiver fazendo Projeto de Sistemas**
 
 ![](http://i.imgur.com/Lakuk5U.jpg)
 
