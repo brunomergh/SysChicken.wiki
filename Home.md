@@ -48,30 +48,33 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
-#ADICIONAR MAIS
+
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
-| RF01 | Eu, como funcionário da lanchonete, posso acessar o sistema para que consiga realizar uma venda | Must | 3 |
-| RF02 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga cadastrar os produtos | Must | 6 |
-| RF03 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga editar os produtos | Should | 2 |
-| RF04 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga apagar os produtos | Could | 1 |
-| RF05 | Eu, como funcionário, posso acessar o sistema para que consiga consultar os produtos | Must | 5 |
-| RF06 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga gerar relatório mensal de vendas | Want| 4 |
-| RF07 | Eu, como funcionário da lanchonete, posso acessar o sistema para ver o estoque atual | Must | 4 |
+| RF01 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga cadastrar produtos | Must | 6 |
+| RF02 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga editar produtos | Could | 4 |
+| RF03 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga apagar produtos | Must | 6 |
+| RF04 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga consultar produtos | Must | 5 |
+| RF05 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga cadastrar itens do cardápio | Must | 6 |
+| RF06 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga editar itens do cardápio | Could| 4 |
+| RF07 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga apagar itens do cardápio | Must| 6 |
+| RF08 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga consultar itens do cardápio | Must | 5 |
+| RF09 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga cadastrar despesas | Must | 5 |
+| RF10 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga remover despesas | Must | 5 |
+| RF11 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga realizar uma compra para o estoque | Must | 10 |
+| RF12 | Eu, como gestor da lanchonete, quero acessar o sistema para consultar o estoque atual | Must | 4 |
+| RF13 | Eu, como funcionário da lanchonete, quero acessar o sistema para que consiga realizar uma venda | Must | 10 |
+| RF14 | Eu, como gestor da lanchonete, quero acessar o sistema para que consiga gerar relatório mensal de vendas | Want| 8 |
 
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
 | RNF01 | O sistema não deve permitir entrada de dados inválidos | Must | 2 | Proteção contra erros | Sistema| 
-| RNF02 | O sistema deve ter uma interface gráfica simples, com poucos botões e ícones indicativos | Should| 3 | Portabilidade | Funcionalidade |
+| RNF02 | O sistema deve ter uma interface gráfica simples, com poucos botões e ícones indicativos | Should| 5 | Portabilidade | Funcionalidade |
 | RNF03 | O tempo de resposta do sistema deve ser menor que 2 segundos | Should| 4 | Desempenho | Funcionalidade |
 | RNF04 | O sistema deve permitir autenticação de usuário através de uma tela de login | Should| 5 | Segurança | Funcionalidade |
 | RNF05 | O sistema deve ser responsivo, permitindo o acesso via Browser ou Smartphone | Should| 7 | Usabilidade | Funcionalidade |
-
-#VERIFICAR OS RNF ABAIXO E INSERIR MAIS
-Os dados precisam ser armazenados para consulta. | Should| 6 | Interoperabilidade | Funcionalidade |
-Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
 
 
 ### 4.3	Regras de Negócio
@@ -112,10 +115,18 @@ inserir principais diagramas comportamentais da análise (principalmente, estado
 
 ### 2.1.1   Plataforma de Implementação e Tecnologias
 
-O sistema será web, pois existem diversas ferramentas para auxiliar na montagem da interface, facilitando o foco dos desenvolvedores para o back-end. Como tecnologia iremos usar o Java 8 para o back-end, Hibernate para conexão com o Banco de Dados(Postgre) e HTML5, CSS e Javascript para criar a interface com o usuário.
+Como apresento no minimundo, a lanchonete em questão apresenta as seguintes características que foram levadas em consideração para a escolha das tecnologias:
+- Trata-se uma lanchonete pequena, que possui apenas 1 computador
+- O sistema deve permitir o controle de vendas e gerar relatórios. Para isso, é necessário que os dados sejam persistidos em um banco de dados
+- A interface deve ser simples, pois os usuários são pessoas leigas em relação à tecnologia
+
+Dadas essas características, optou-se pela implementação de um sistema web, apesar de existir apenas 1 computador. Essa decisão foi tomada levando em consideração que o sistema pode vir a se tornar um produto também para outras microempresas. Além disso, foi pensado também na possível expansão da lanchonete, facilitando a implementação e manutenção, caso existam vários outros computadores.
+
+A linguagem utilizada será Python, por se tratar de uma linguagem simples e rápida para o desenvolvimento, juntamente com HML5, CSS e JavaScript para a interface web com o usuário, além do framework Django. Para a conexão com o banco de dados Postgre, será utilizado o Hibernate.
 
 
 ### 2.1.2   Atributos de Qualidade e Táticas
+## Táticas: estão corretas porém muito simples. Vejam o catálogo de táticas na apostila.
 
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
@@ -128,7 +139,7 @@ O sistema será web, pois existem diversas ferramentas para auxiliar na montagem
 | Usabilidade | RNF07 | Uso de Design responsivo nas interfaces gráficas. |
 
 ### 2.1.3   Arquitetura de Software
-
+## Arquitetura: simples e sem descrição e justificativa
 ![](http://i.imgur.com/okRAuHK.jpg)
 
 
