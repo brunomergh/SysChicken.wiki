@@ -48,29 +48,30 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
-
+#ADICIONAR MAIS
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
-| RF01 | Eu, como usuário, posso acessar o sistema para que consiga realizar uma venda. | Must | 3 |
-| RF02 | Eu, como usuário, posso acessar o sistema para que consiga cadastrar os produtos. | Must | 6 |
-| RF03 | Eu, como cliente, posso acessar o sistema para que consiga consultar os produtos. | Must | 5 |
-| RF04 | Eu, como cliente, posso acessar o sistema para que consiga editar os produtos. | Should | 2 |
-| RF05 | Eu, como cliente, posso acessar o sistema para que consiga apagar os produtos. | Could | 1 |
-| RF06 | Eu, como cliente, posso acessar o sistema para que consiga gerar relatório de vendas. | Want| 4 |
-| RF07 | Eu, como cliente, posso acessar o sistema para ver o estoque atual. | Must | 4 |
+| RF01 | Eu, como funcionário da lanchonete, posso acessar o sistema para que consiga realizar uma venda | Must | 3 |
+| RF02 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga cadastrar os produtos | Must | 6 |
+| RF03 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga editar os produtos | Should | 2 |
+| RF04 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga apagar os produtos | Could | 1 |
+| RF05 | Eu, como funcionário, posso acessar o sistema para que consiga consultar os produtos | Must | 5 |
+| RF06 | Eu, como gestor da lanchonete, posso acessar o sistema para que consiga gerar relatório mensal de vendas | Want| 4 |
+| RF07 | Eu, como funcionário da lanchonete, posso acessar o sistema para ver o estoque atual | Must | 4 |
 
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
-| RNF01 | Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
-| RNF02 | O sistema não deve permitir entrada de dados inválidos. | Must | 2 | Proteção contra erros | Sistema| 
-| RNF03 | O sistema deve ter uma interface gráfica sugestiva, com poucos botões e ícones indicativos. | Should| 3 | Portabilidade | Funcionalidade |
-| RNF04 | O tempo de resposta do sistema deve ser menor que 2 segundos. | Should| 4 | Desempenho | Funcionalidade |
-| RNF05 | Autenticação de usuário. | Should| 5 | Segurança | Funcionalidade |
-| RNF06 | Os dados precisam ser armazenados para consulta. | Should| 6 | Interoperabilidade | Funcionalidade |
-| RNF07 | A interface do sistema deverá se comporta adequadamente independente do front-end que será utilizado para acesso – Browser, Smartphone ou Tablet. | Should| 7 | Usabilidade | Funcionalidade |
+| RNF01 | O sistema não deve permitir entrada de dados inválidos | Must | 2 | Proteção contra erros | Sistema| 
+| RNF02 | O sistema deve ter uma interface gráfica simples, com poucos botões e ícones indicativos | Should| 3 | Portabilidade | Funcionalidade |
+| RNF03 | O tempo de resposta do sistema deve ser menor que 2 segundos | Should| 4 | Desempenho | Funcionalidade |
+| RNF04 | O sistema deve permitir autenticação de usuário através de uma tela de login | Should| 5 | Segurança | Funcionalidade |
+| RNF05 | O sistema deve ser responsivo, permitindo o acesso via Browser ou Smartphone | Should| 7 | Usabilidade | Funcionalidade |
 
+#VERIFICAR OS RNF ABAIXO E INSERIR MAIS
+Os dados precisam ser armazenados para consulta. | Should| 6 | Interoperabilidade | Funcionalidade |
+Deve ser implementado de forma a facilitar a manutenção. | Must | 1 | Manutenabilidade | Funcionalidade  | 
 
 
 ### 4.3	Regras de Negócio
