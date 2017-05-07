@@ -74,7 +74,8 @@ O sistema também deve contar com as telas de login e telas de relatório. Eles 
 | RNF02 | O sistema deve ter uma interface gráfica simples, com poucos botões e ícones indicativos | Should| 5 | Portabilidade | Funcionalidade |
 | RNF03 | O tempo de resposta do sistema deve ser menor que 2 segundos | Should| 4 | Desempenho | Funcionalidade |
 | RNF04 | O sistema deve permitir autenticação de usuário através de uma tela de login | Should| 5 | Segurança | Funcionalidade |
-| RNF05 | O sistema deve ser responsivo, permitindo o acesso via Browser ou Smartphone | Should| 7 | Usabilidade | Funcionalidade |
+| RNF05 | O sistema deve ser responsivo, permitindo o acesso via Browser ou Smartphone | Should| 7 | Portabilidade | Funcionalidade |
+| RNF06 | O sistema deve armazenar o histórico de transações de compra e vendas | Should | 4 | Funcionalidade |
 
 
 ### 4.3	Regras de Negócio
@@ -115,7 +116,7 @@ inserir principais diagramas comportamentais da análise (principalmente, estado
 
 ### 2.1.1   Plataforma de Implementação e Tecnologias
 
-Como apresento no minimundo, a lanchonete em questão apresenta as seguintes características que foram levadas em consideração para a escolha das tecnologias:
+Como descrito no minimundo, a lanchonete em questão apresenta as seguintes características que foram levadas em consideração para a escolha das tecnologias:
 - Trata-se uma lanchonete pequena, que possui apenas 1 computador
 - O sistema deve permitir o controle de vendas e gerar relatórios. Para isso, é necessário que os dados sejam persistidos em um banco de dados
 - A interface deve ser simples, pois os usuários são pessoas leigas em relação à tecnologia
