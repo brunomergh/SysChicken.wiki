@@ -1,14 +1,15 @@
-# TRABALHO INTEGRADO: SysChicken
+# SysChicken
 
-Trabalho desenvolvido durante a disciplina de:
+Trabalho desenvolvido para a disciplina de:
 - Projeto de Sistemas
 
 
-**INTEGRANTES DO GRUPO:** 
+**Integrantes do Grupo:** 
 - Bruno Dell'Orto Mergh
 - Gabriela Pontes Breder<br>
 
         
 # Sumário
 
-
+## [Gerência de Requisitos]
+## [Desenvolvimento do Sistema](https://github.com/brunomergh/SysChicken/wiki/Desenvolvimento-do-Sistema)
