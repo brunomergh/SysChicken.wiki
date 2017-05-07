@@ -1,5 +1,3 @@
-# Gerência de Requisitos
-
 ## 1	Motivação e Propósito do Sistema 
 
 A motivação do desenvolvimento e implementação do SysChicken surgiu da necessidade real de duas sócias de uma lanchonete que vende franguinho em Vitória. Não há qualquer tipo de sistema tecnológico para auxiliar nos pedidos, controle de estoque e de caixa e, por conta disso, o mínimo controle financeiro que existe acontece por meio de papeis. Muitas vezes os ingredientes acabam no meio da noite e ambas as sócias tiram dinheiro o do próprio bolso para suprir a necessidade momentânea de procurar algum estabelecimento aberto que tenha o produto. A fim de gerenciar a lanchonete, o SysChicken é um sistema com o propósito de oferecer o controle de pedidos, estoque e caixa, e com isso ajudar para que o estabelecimento se mantenha e cresça cada dia mais com o auxílio da Tecnologia da Informação.
